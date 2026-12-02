@@ -1,8 +1,15 @@
 {
   "Day": "2026-12-02",
   "MorningSent": true,
-  "AllDoneSent": true,
+  "AllDoneSent": false,
   "NightSent": false,
-  "LastReminder": "2026-12-02T12:00:48.1153227+02:00",
-  "Cards": {}
+  "LastReminder": "2026-12-02T15:31:02.1946196+02:00",
+  "Cards": {
+    "42ad7df0-d982-80c3-8b0e-f07749bba148": {
+      "MessageId": 215,
+      "Done": false,
+      "Title": "ENGLISH",
+      "Sig": "A86F7F4D022DD51485ADEC479215C44ADADC57F604D3CB270886B9CA02295AE0"
+    }
+  }
 }
