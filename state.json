@@ -3,16 +3,16 @@
   "MorningSent": true,
   "AllDoneSent": false,
   "NightSent": false,
-  "LastReminder": "2026-12-02T15:35:56.1816159+02:00",
+  "LastReminder": "2026-12-02T19:40:53.9968658+02:00",
   "Cards": {
     "42ad7df0-d982-80c3-8b0e-f07749bba148": {
-      "MessageId": 220,
+      "MessageId": 223,
       "Done": false,
       "Title": "ENGLISH",
       "Sig": "A86F7F4D022DD51485ADEC479215C44ADADC57F604D3CB270886B9CA02295AE0"
     },
     "42ad7df0-d982-8025-9166-ee4f5d678514": {
-      "MessageId": 218,
+      "MessageId": 222,
       "Done": false,
       "Title": "PROGRAMING",
       "Sig": "749F9CD8D011397E13591D3C733D6FAD79874ACF882D8F10A5C90BF5C39F00FD"
