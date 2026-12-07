@@ -2,7 +2,7 @@
   "Day": "2026-12-07",
   "MorningSent": true,
   "AllDoneSent": true,
-  "NightSent": false,
+  "NightSent": true,
   "LastReminder": "2026-12-07T12:00:53.2182501+02:00",
   "Cards": {}
 }
