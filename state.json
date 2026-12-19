@@ -2,7 +2,7 @@
   "Day": "2026-12-19",
   "MorningSent": true,
   "AllDoneSent": true,
-  "NightSent": false,
+  "NightSent": true,
   "LastReminder": "2026-12-19T21:40:56.7553382+02:00",
   "Cards": {
     "43bd7df0-d982-80a5-a98f-e4e932a3ae01": {
