@@ -4,18 +4,5 @@
   "AllDoneSent": false,
   "NightSent": true,
   "LastReminder": "2026-12-25T00:00:57.6081323+02:00",
-  "Cards": {
-    "440d7df0-d982-80b0-84e9-cd9348ee1b93": {
-      "MessageId": 274,
-      "Done": false,
-      "Title": "ENGLISH",
-      "Sig": "70B44662255C4302672C6C0741666726DFB677C1FEC281DB045D1164D6A34BE6"
-    },
-    "440d7df0-d982-802c-b3f3-cecea864b97b": {
-      "MessageId": 275,
-      "Done": false,
-      "Title": "PROGRAMING",
-      "Sig": "734B22C2315FD47A4E6F020F8DCD8AB85B77C21BC67B67177FDC5EF945855636"
-    }
-  }
+  "Cards": {}
 }
