@@ -3,13 +3,25 @@
   "MorningSent": true,
   "AllDoneSent": false,
   "NightSent": false,
-  "LastReminder": "2026-12-27T16:00:58.2280597+02:00",
+  "LastReminder": "2026-12-27T16:50:52.9372588+02:00",
   "Cards": {
     "441d7df0-d982-80e3-8e76-e2717bf84176": {
-      "MessageId": 321,
+      "MessageId": 327,
       "Done": false,
       "Title": "sleep",
       "Sig": "3950717FC8994E61E69C090AB840D877D3ABA27002176CF023FF85BF8BDB89D3"
+    },
+    "440d7df0-d982-802c-b3f3-cecea864b97b": {
+      "MessageId": 323,
+      "Done": false,
+      "Title": "PROGRAMING",
+      "Sig": "DAE6AD3396163C5CF499A32E7184D59C5575A6448D98904777E8A19081B0C923"
+    },
+    "440d7df0-d982-80b0-84e9-cd9348ee1b93": {
+      "MessageId": 325,
+      "Done": false,
+      "Title": "ENGLISH",
+      "Sig": "B4AC92C73C5CF244ED17D8A65839FF6A2D3B50BDD10D19C21466796621F7E758"
     }
   }
 }
